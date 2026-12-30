@@ -87,7 +87,7 @@ La semilla global es 2026 (`src/aki/config.py`). Un resultado guardado se reutil
 
 ## Privacidad
 
-- La base fuente no se distribuye. Se recibió sin nombre ni RUT de los pacientes y se trata como base desidentificada.
+- La base fuente no se distribuye. Se recibió anonimizada, sin nombre ni RUT de los pacientes.
 - No se publican las predicciones por episodio (`results/oof`), los modelos serializados (`results/models`) ni el listado de conciliación para el custodio.
 - En los notebooks se omitieron las salidas que muestran registros individuales. Cada una lleva una nota en su lugar.
 - `.gitignore` bloquea la base, los datos derivados y esos archivos.

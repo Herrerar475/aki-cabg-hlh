@@ -1,0 +1,11 @@
+{
+  "aucs": {
+    "RL": 0.668,
+    "RF": 0.658,
+    "XGB": 0.651
+  },
+  "mayor_auc": "RL",
+  "significativo": false,
+  "seleccionado": "RL",
+  "contraste": "RF"
+}

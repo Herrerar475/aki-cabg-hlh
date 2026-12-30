@@ -1,0 +1,23 @@
+# Datos de pacientes y derivados por episodio: nunca se versionan
+data/raw/*
+!data/raw/LEEME.txt
+data/processed/
+data/restringido/
+*.xlsx
+*.xls
+*.pkl
+*.joblib
+results/oof/
+results/models/
+results/tables/01_fechas_discordantes.csv
+results/tables/01_duplicados.csv
+results/tables/06_shap_local.csv
+results/tables/06_lime_explicaciones.csv
+results/tables/06_casos_probabilidades.csv
+results/figures/fig_shap_local.png
+results/figures/fig_shap_lime_local.png
+results/figures/fig_reporte_prototipo.png
+# Entorno
+__pycache__/
+.ipynb_checkpoints/
+.venv/

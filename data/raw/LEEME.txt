@@ -1,0 +1,2 @@
+Coloque aquí el archivo BBDD_Pacientes_Renal_ML_Anonimizada.xlsx entregado por el Hospital Las Higueras.
+El archivo no se distribuye con el repositorio por resguardo de la privacidad.

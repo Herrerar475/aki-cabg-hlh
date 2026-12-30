@@ -1,0 +1,8 @@
+paso,n,detalle,eventos_aki_proxy
+Registros fuente (hojas 2023-2025),1593,,
+CRM registrada como «Sí»,1046,547 excluidos: sin CRM,
+Edad válida ≥ 18 años,1045,1 excluidos: edad inválida o < 18,
+Fecha de cirugía 2023-2025,1041,4 excluidos: fecha fuera del período,
+Sin duplicados,1036,5 excluidos: duplicados (idénticos: se conserva uno; discordantes: todos),
+Sin diálisis preoperatoria,1009,27 excluidos: diálisis preoperatoria (AKI no aplicable),
+Par válido de creatininas (cohorte analítica),955,"54 excluidos: creatinina ausente, cero o no convertible",122

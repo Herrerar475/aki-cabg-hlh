@@ -1,0 +1,19 @@
+campo,% vacío,valores distintos (no vacíos),valor más frecuente,% con ese valor
+Tipo de intervención,0.0,1,Isolated CABG,100.0
+Débito urinario,0.0,2,Anuria,99.9
+Temperatura,0.0,2,No,99.9
+Índice cardíaco,0.0,2,No,99.9
+Hemoglobina Pre CEC,99.9,1,11,0.1
+Hemoglobina en CEC,99.9,1,9,0.1
+Lactato CEC,99.9,1,1.56,0.1
+Glicemia máxima en CEC,99.9,1,172,0.1
+Uso de Vasopresor: NAD,0.0,1,No,100.0
+Valor Vasopresor,0.0,1,<0.1,100.0
+Transfusión en CEC - GR,99.7,3,1,0.1
+Protección miocárdica - Tipo de cardioplejia,99.9,1,Hemática,0.1
+Urgencia,0.0,1,Electiva,100.0
+Insuficiencia renal,0.0,1,Normal (CC >85 ml/min),100.0
+NYHA,0.0,1,Desconocido,100.0
+Diabetes insulina dependiente,0.0,1,No,100.0
+Situación crítica pre-operatoria__1,0.0,1,No,100.0
+CCS class 4 angina,0.0,1,Desconocido,100.0

@@ -1,0 +1,5 @@
+caso,R1_SHAP,R1_LIME,comunes_top5,mismo_signo,comparadas
+VP de mayor riesgo,Tiempo de CEC (min),eGFR CKD-EPI 2021,5,5,5
+FN de menor riesgo,eGFR CKD-EPI 2021,FA preoperatoria,5,5,5
+Caso cercano al umbral,eGFR CKD-EPI 2021,eGFR CKD-EPI 2021,4,5,5
+VN típico,Tiempo de CEC (min),FA preoperatoria,4,5,5

@@ -1,0 +1,8 @@
+"Control (cohorte analítica, n = 955)",Episodios,Eventos aki_proxy
+Fecha de nacimiento ausente o no plausible,3,0
+Nacimiento posterior a la cirugía,2,0
+|Edad registrada − edad cumplida| > 1 año,44,4
+|Edad registrada − edad cumplida| > 10 años,20,2
+Cirugía anterior al ingreso,11,3
+Cirugía > 1 año después del ingreso,1,0
+Cronología anómala (cualquiera de las dos anteriores),12,3

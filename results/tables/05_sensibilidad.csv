@@ -1,0 +1,16 @@
+Análisis,n,eventos,Modelo,AUC (IC 95 %),Brier,Pendiente (sin recalibrar),CITL (sin recalibrar),p media predicha,p Holm vs RL
+"Principal (aki_proxy, cohorte completa, 10 rep.)",955,122,RL,0.668 (0.611–0.722),0.106,0.947,-0.004,0.128,
+"Principal (aki_proxy, cohorte completa, 10 rep.)",955,122,RF,0.658 (0.602–0.712),0.1064,1.005,0.0,0.128,1.0
+"Principal (aki_proxy, cohorte completa, 10 rep.)",955,122,XGB,0.651 (0.594–0.705),0.1072,0.939,0.026,0.125,1.0
+S1: aki_razon,955,60,RL,0.562 (0.482–0.643),0.0588,0.817,0.018,0.062,
+S1: aki_razon,955,60,RF,0.579 (0.500–0.657),0.0584,0.783,-0.0,0.063,0.62
+S1: aki_razon,955,60,XGB,0.571 (0.490–0.650),0.0587,0.687,0.015,0.062,0.62
+S2: CRM sin valvular registrada,846,94,RL,0.649 (0.582–0.715),0.0947,1.053,0.001,0.111,
+S2: CRM sin valvular registrada,846,94,RF,0.636 (0.568–0.701),0.0945,1.009,0.012,0.11,1.0
+S2: CRM sin valvular registrada,846,94,XGB,0.631 (0.565–0.699),0.0946,0.928,0.033,0.108,1.0
+S3: ponderación de clases,955,122,RL,0.663 (0.608–0.715),0.2141,0.798,-1.879,0.445,
+S3: ponderación de clases,955,122,RF,0.658 (0.604–0.712),0.1699,0.699,-1.486,0.358,1.0
+S3: ponderación de clases,955,122,XGB,0.621 (0.565–0.677),0.1437,0.401,-1.052,0.26,1.0
+S4: casos completos (post hoc),780,96,RL,0.672 (0.607–0.731),0.1021,1.029,-0.002,0.123,
+S4: casos completos (post hoc),780,96,RF,0.665 (0.602–0.722),0.103,1.088,0.008,0.122,1.0
+S4: casos completos (post hoc),780,96,XGB,0.648 (0.581–0.709),0.104,0.912,0.026,0.12,1.0

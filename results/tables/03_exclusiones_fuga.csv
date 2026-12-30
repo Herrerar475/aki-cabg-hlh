@@ -1,0 +1,17 @@
+campo,motivo,categoría
+Creatinina post-operatoria,Define el desenlace,Fuga
+RIFLE,Derivado de las mismas creatininas,Fuga
+Diálisis postop,Posterior a la cirugía,Fuga
+Fecha de alta / Días de estadía / UCO,Posterior,Fuga
+Defunción < 30 días / Fecha de defunción,Posterior,Fuga
+Transfusiones GR/plasma/plaquetas,Postoperatorias,Fuga
+"Complicaciones postoperatorias (FA postop, vasoplejía, bajo gasto, reoperación, etc.)",Posteriores,Fuga
+Reinternación < 30 días / Traslado a otro hospital,Posteriores,Fuga
+Última creatinina preoperatoria,Contenida en eGFR; acoplada al desenlace,Redundancia
+Clampeo (mín) / Hora inicio-fin,Colineales con CEC (mín); extremos implausibles,Redundancia
+"NYHA, Tabaquismo, Dislipidemia, ACV",> 20 % desconocido con estructura por año,Calidad
+Hb glicosilada,85 % cero o vacío,Calidad
+"Hb/lactato/glicemia en CEC, débito urinario, temperatura, índice cardíaco, NAD",Vacíos o constantes,Calidad
+"Bloque de insumos de EuroSCORE II (18 campos tras «Logístico», incluido «Tipo de intervención» = «Isolated CABG»)",Un único valor en los 1.593 registros (valor por defecto),Calidad
+«Aditivo» (EuroSCORE aditivo) / «Logístico» (EuroSCORE logístico),Solo 2023–2024; «Logístico» se usó como comparador descriptivo,Comparador
+"Procedencia, Compra de servicio, Perfusión, Previsión",Administrativos o identificadores,Privacidad / transportabilidad

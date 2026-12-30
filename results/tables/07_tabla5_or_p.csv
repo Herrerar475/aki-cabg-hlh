@@ -1,0 +1,19 @@
+predictor,incremento,n,OR,IC_inf,IC_sup,p,prueba
+Edad (años),10,955,1.3675,1.1081,1.6876,0.0015,Mann-Whitney
+Sexo femenino,1,948,1.5498,1.0109,2.3762,0.0433,chi2
+eGFR CKD-EPI 2021,10,948,0.7785,0.7206,0.8411,0.0,Mann-Whitney
+IMC (kg/m²),5,885,1.0982,0.8842,1.364,0.3248,Mann-Whitney
+Diabetes,1,955,1.0227,0.6993,1.4956,0.9078,chi2
+Hipertensión arterial,1,955,1.5505,0.8469,2.8387,0.1524,chi2
+FA preoperatoria,1,955,3.5091,1.8399,6.6924,0.0001,chi2
+EPOC,1,947,1.7928,0.8057,3.9891,0.1472,chi2
+Enf. vascular periférica,1,954,1.5523,0.7346,3.2799,0.2459,chi2
+Insuficiencia cardíaca,1,955,1.0678,0.7262,1.5701,0.7386,chi2
+FEVI (%),10,902,1.0593,0.886,1.2665,0.5787,Mann-Whitney
+Síndrome coronario agudo,1,951,1.0798,0.7355,1.5855,0.695,chi2
+Situación crítica preop.,1,955,1.8784,0.8405,4.1979,0.1334,Fisher
+Cirugía urgente/emergente,1,955,1.4199,0.9028,2.233,0.1277,chi2
+Con CEC,1,945,1.2568,0.6518,2.4235,0.4942,chi2
+Tiempo de CEC (min),30,902,1.2962,1.128,1.4895,0.0159,Mann-Whitney
+Cirugía valvular,1,955,2.7654,1.7109,4.4701,0.0,chi2
+N.º de puentes,1,955,0.7996,0.6342,1.0083,0.1024,Mann-Whitney

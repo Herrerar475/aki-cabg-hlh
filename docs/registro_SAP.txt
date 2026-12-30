@@ -1,0 +1,4 @@
+SAP_v1.0.md
+SHA-256: 12073849b8145d979071270add59d6c413693d66b1501c8a8f1a7d08eaa91044
+Fijado: 2026-11-29T14:15:08-03:00 (America/Santiago)
+Estado: fijado antes del primer ajuste de modelos predictivos.

@@ -1,0 +1,66 @@
+{
+  "RL": {
+    "params": {
+      "modelo__C": 0.1768379846596558,
+      "modelo__l1_ratio": 0.5,
+      "seleccionar__max_features": 8,
+      "spline__spl": "passthrough"
+    },
+    "umbral_youden": 0.12006014752903181,
+    "seleccionadas": [
+      "edad",
+      "sexo_fem",
+      "egfr",
+      "fa_preop",
+      "epoc",
+      "fevi",
+      "cec_min",
+      "n_puentes"
+    ]
+  },
+  "XGB": {
+    "params": {
+      "modelo__colsample_bytree": 0.8,
+      "modelo__gamma": 0,
+      "modelo__learning_rate": 0.0125126322018861,
+      "modelo__max_depth": 2,
+      "modelo__min_child_weight": 5,
+      "modelo__n_estimators": 100,
+      "modelo__reg_lambda": 1,
+      "modelo__subsample": 0.8,
+      "seleccionar__max_features": 8
+    },
+    "umbral_youden": 0.13433699309825897,
+    "seleccionadas": [
+      "edad",
+      "sexo_fem",
+      "egfr",
+      "fa_preop",
+      "epoc",
+      "fevi",
+      "cec_min",
+      "n_puentes"
+    ]
+  },
+  "RF": {
+    "params": {
+      "seleccionar__max_features": 10,
+      "modelo__min_samples_leaf": 40,
+      "modelo__max_features": 0.5,
+      "modelo__max_depth": 3
+    },
+    "umbral_youden": 0.1545461618564488,
+    "seleccionadas": [
+      "edad",
+      "sexo_fem",
+      "egfr",
+      "fa_preop",
+      "epoc",
+      "fevi",
+      "sca",
+      "sit_critica",
+      "cec_min",
+      "n_puentes"
+    ]
+  }
+}

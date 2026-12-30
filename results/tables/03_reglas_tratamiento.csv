@@ -1,0 +1,18 @@
+etapa,regla,variable,registros afectados,justificación
+Armonización,"Inserción de la columna «Código Fonasa» que falta en la hoja 2023, para alinear las tres hojas",Todas,516 registros (hoja 2023),Las hojas anuales tienen columnas desalineadas
+Armonización,Sufijo «__k» en nombres de columna repetidos,"Bloques repetidos (p. ej., EuroSCORE II)",30 columnas,Evitar que dos campos distintos compartan nombre
+Conversión,Texto a número: primer número de la celda; sin número → faltante,"Edad, Peso, Altura, FEVI, Tiempo de CEC, N.º de puentes, Creatinina basal, Creatinina postoperatoria",3.716 celdas de texto convertidas; 1 sin número,"Campos numéricos almacenados como texto (p. ej., unidades en la celda)"
+Período,"Período definido por la fecha de cirugía, no por la hoja",Fecha de cirugía,9 registros con CRM discordantes con su hoja; 4 excluidos,Las hojas se organizan por año de ingreso
+Desenlace,"Criterios de creatinina en centésimas de mg/dL, con límites inclusivos","aki_proxy, aki_razon",1 episodio reclasificado entre criterios; 0 etiquetas cambiadas,"Evitar errores de punto flotante (Anexo D, C1)"
+Codificación,"Sí = 1, No = 0, «Desconocido» o vacío → faltante",10 binarios,EPOC 8; SCA 4; Enfermedad vascular periférica 1; CEC 10; resto 0,No inventar categorías; los faltantes se imputan dentro del pipeline
+Codificación,"Femenino = 1, Masculino = 0, «Desconocido» → faltante",Sexo,7,Idem
+Codificación,Electiva = 0; Urgente o Emergente = 1,Urgencia,179 urgentes o emergentes,Pocos emergentes para una categoría propia
+Derivación,"eGFR por CKD-EPI 2021 con creatinina basal, edad y sexo; faltante si falta el sexo",eGFR,948 calculados; 7 faltantes,"Ecuación sin raza (Inker et al., 2021)"
+Unidades,Talla menor que 3 se interpreta en metros y se multiplica por 100,Altura → IMC,3,Registro mixto en metros y centímetros
+Plausibilidad,IMC fuera de 13–60 kg/m² → faltante,IMC,"3 (además, 67 sin peso o talla)",Valores incompatibles con un adulto operado; rango fijado a priori
+Plausibilidad,FEVI de 0 o fuera de 10–85 % → faltante,FEVI,46 con 0 (valor por defecto) y 1 fuera de rango (86 %); 6 vacíos,0 % no es posible en un paciente operado; rango fijado a priori
+Plausibilidad,Tiempo de CEC fuera de 10–400 min → faltante,Tiempo de CEC,0,Duraciones incompatibles con una CRM; rango fijado a priori
+Coherencia,CEC = No → tiempo de CEC = 0 min,Tiempo de CEC,"103 sin CEC, de ellos 1 con minutos registrados",Cirugía sin bomba; el tiempo de CEC es 0 por definición
+Plausibilidad,Número de puentes fuera de 0–6 → faltante,N.º de puentes,0,Rango fijado a priori
+Selección de campos,"Exclusión de campos constantes, con más de 20 % de faltantes o posteriores a la cirugía",Ver sección 2,16 grupos de campos,Calidad y control de fuga de información
+Dentro del pipeline,"Imputación iterativa con el año de cirugía como auxiliar; recorte de binarios a [0, 1]; estandarización",18 predictores,213 celdas faltantes en 175 episodios,Se ajusta en cada pliegue de entrenamiento (sin fuga)

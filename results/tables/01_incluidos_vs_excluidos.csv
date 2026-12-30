@@ -1,0 +1,3 @@
+par_valido,n,edad mediana,% femenino,% diabetes,% valvular,% urgente/emergente,Defunción <30 d: Sí,Defunción <30 d: Desconocido,Defunción <30 d: conocidos,% defunción (sobre total),% defunción (sobre conocidos)
+Excluidos (sin par válido),54,68.0,22.2,53.7,20.4,13.0,6,20,34,11.1,17.6
+Incluidos,955,65.0,21.7,48.7,11.4,18.7,25,223,732,2.6,3.4

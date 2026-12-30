@@ -1,0 +1,5 @@
+caso,coincidencia SHAP–LIME (top-5)
+VP de mayor riesgo,1.0
+FN de menor riesgo,1.0
+Caso cercano al umbral,0.6666666666666666
+VN típico,0.6666666666666666

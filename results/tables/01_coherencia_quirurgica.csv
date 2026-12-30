@@ -1,0 +1,8 @@
+Control,n
+CRM con 0 puentes registrados,9
+  de ellos con «Cirugía valvular» = No,8
+CEC = No con minutos de CEC > 0 (cec_min se fijó en 0),1
+S2: episodios con «Cirugía valvular» = No,846
+  de ellos con «Aórtica» = Sí,2
+  de ellos con «Defecto del septum interventricular» distinto de No,1
+Pares con igual fecha de nacimiento y sexo en la cohorte final (revisión),25

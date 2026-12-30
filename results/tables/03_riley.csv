@@ -1,0 +1,10 @@
+escenario,n,eventos,C anticipado,R2CS,P máx. criterio 1,P máx. criterio 2,n mínimo criterio 3,n requerido 18 parámetros (criterio 1)
+Cohorte principal (aki_proxy),955,122,0.7,0.0538,5.9,26.6,172,2920
+Cohorte principal (aki_proxy),955,122,0.75,0.0915,10.2,27.2,172,1679
+Cohorte principal (aki_proxy),955,122,0.8,0.1333,15.3,27.8,172,1124
+CRM sin valvular registrada (aki_proxy),846,94,0.7,0.0532,5.2,22.1,152,2953
+CRM sin valvular registrada (aki_proxy),846,94,0.75,0.0817,8.0,22.5,152,1893
+CRM sin valvular registrada (aki_proxy),846,94,0.8,0.1219,12.3,23.0,152,1237
+Cohorte principal (aki_razon),955,60,0.7,0.0288,3.1,18.3,91,5529
+Cohorte principal (aki_razon),955,60,0.75,0.0542,5.9,18.6,91,2896
+Cohorte principal (aki_razon),955,60,0.8,0.0752,8.3,18.8,91,2063

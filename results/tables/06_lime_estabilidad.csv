@@ -1,0 +1,5 @@
+caso,jaccard_medio,jaccard_min
+VP de mayor riesgo,1.0,1.0
+FN de menor riesgo,0.8814814814814813,0.6666666666666666
+Caso cercano al umbral,1.0,1.0
+VN típico,0.8444444444444443,0.6666666666666666

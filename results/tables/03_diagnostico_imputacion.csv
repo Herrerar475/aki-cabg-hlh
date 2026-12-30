@@ -1,0 +1,10 @@
+predictor,imputados,observado: media (DE),imputado: media (DE),imputados fuera del rango observado
+Sexo femenino,7,21.8 %,21.0 % (prob. media),0
+eGFR CKD-EPI 2021,7,79.5 (23.3),85.0 (12.7),0
+IMC (kg/m²),70,27.6 (4.4),27.4 (1.1),0
+EPOC,8,4.2 %,3.9 % (prob. media),0
+Enf. vascular periférica,1,5.2 %,2.3 % (prob. media),0
+FEVI (%),53,50.3 (11.2),51.0 (2.8),0
+Síndrome coronario agudo,4,55.7 %,29.2 % (prob. media),0
+Con CEC,10,89.1 %,81.7 % (prob. media),0
+Tiempo de CEC (min),53,59.7 (37.2),69.9 (27.0),0
